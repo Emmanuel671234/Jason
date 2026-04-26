@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Json</title>
+</head>
+<body>
+    <h3> Converting JSON into a string and vice versa</h3>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+
+    <script>
+        var student={
+        "name":"penguin",
+        "age":12,
+        "Grade":10
+        }
+    var student_json=JSON.stringify(student)
+    document.getElementById("demo1").innerHTML=student_json
+    var student_string=JSON.parse(student_json)
+    document.getElementById("demo2").innerHTML=student_string["name"] + "<br>" +student_string["age"] +"<br>"+ student_string["Grade"]
+    </script>
+</body>
+</html>
